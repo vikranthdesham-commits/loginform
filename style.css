@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+body{
+    font-family: Arial, sans-serif;
+    background:linear-gradient(to right, #e2e2e2, #c9d6ff);
+    color: #333;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    min-height: 100vh;
+    display: flex;
+}
+.form-box {
+    background-color: aliceblue;
+    padding: 30px;
+    margin: 50px auto;
+    width: 300px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    display: none;
+}
+ h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+button {
+    text-align: center;
+    height: 40px;
+    width: 300px;
+    margin: auto;
+    button-align: center;
+    
+    color: white;
+    border: none;
+    border-radius: 5px;  
+    padding: 12px ;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+    transition: 0.5s;
+     background: #6884d3;
+
+}
+button:hover {
+   
+    background-color: rgb(26, 123, 141);
+}
+p {
+    text-align: center;
+    font-size: 14.5px;
+    margin-bottom: 10px;
+}
+.container {
+    margin: 0 15px;
+}
+h2 {
+    color: #333;
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-box.active{
+    display: block;
+}
+input[type="email"], input[type="password"], input[type="text"] ,select[name="role"] {  
+    width: 92%;
+    padding: 12px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 5px;
+   
+
+}
+.error-message {
+    padding: 12px;
+    background-color: #f8d7da;
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+h1 span, p span {
+    color: #6884d3;
+    fontsize: 20px;
+}   
+.box p {
+    font-size: 16px;
+}
+.boxbutton {
+    width: 100%;
+    padding: 12px;
+    background-color: #6884d3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.5s;
+}
